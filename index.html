@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokédex PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="toggleMusic()" class="music-btn">🎵 Música</button>
+
+
+<div class="pokedex">
+
+    <div class="screen">
+        <div class="header">
+            <h2>POKÉDEX</h2>
+        </div>
+
+        <div class="search">
+    <input type="text" id="pokemonName" placeholder="Nombre del Pokémon">
+    <button onclick="buscarPokemon()">Buscar</button>
+    <button onclick="toggleShiny()">Shiny ✨</button>
+        </div>
+        <div id="loader" class="loader hidden"></div>
+        <div id="resultado" class="pokemon-info"></div>
+    </div>
+
+</div>
+
+<audio id="searchSound"></audio>
+
+<script src="script.js"></script>
+
+<audio id="bgMusic" src="audio/ciudad-azulona.mp3" loop></audio>
+
+</body>
+</html>
